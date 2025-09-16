@@ -1,0 +1,146 @@
+h1 {color: rgb(240, 245, 240);}
+h2 {color: rgb(220, 225, 220);}
+p {color: rgb(243, 248, 243);}
+body.index-page {
+    background-image:url("Images/1.jpeg");
+    
+    
+}
+body.next-page {
+    background-image:url("Images/1.jpeg");
+    p {
+        font-size: 20px;
+    }
+    
+}
+body.second-page {
+    background-image:url("Images/4.jpeg");
+    background-position: center;
+    
+    
+}
+body.third-page {
+    background-image:url("Images/1.jpeg");
+    p {
+        font-size: 20px;
+    }
+    
+}
+body.fourth-page {
+    background-image:url("Images/1.jpeg");
+    p {
+        font-size: 20px;
+    }
+   
+    
+}
+body.fifth-page {
+    background-image:url("Images/1.jpeg");
+    p {
+        font-size: 20px;
+    }
+    
+    
+}
+body.sixth-page {
+    background-image:url("Images/1.jpeg");
+    p {
+        font-size: 20px;
+    }
+}
+
+h1{
+    font-size: 100px;
+}
+p{
+    font-size: 80px;
+}
+body.index-page {
+    h1{
+        font-size: 64px;
+    }
+    p{
+        font-size: 20px;
+    }
+}
+.second-page img {
+    position: absolute;
+    top: 45%;
+    right: 20%;
+    transform: translateY(-50%) ;
+}
+.second-page img {
+    width: 200px;
+    height: 150px;
+
+}
+.second-page img{
+    animation: spin 4s linear infinite;
+    transform-origin: center;
+}
+@keyframes spin {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+        
+}
+
+.second-page img{
+    animation: colorcycle 2s linear infinite;
+}
+@keyframes colorcycle {
+    0% {
+        filter: grayscale(100%) brightness(0%);
+    }
+       
+    16% { 
+        filter: hue-rotate(90deg) brightness(100%); 
+    } 
+    33% { filter: hue-rotate(200deg) brightness(100%); /* blue */ 
+    } 
+    50% { filter: hue-rotate(0deg) brightness(100%); /* red */ 
+    } 
+    66% { filter: hue-rotate(270deg) brightness(100%); /* purple */ 
+    } 
+    83% { filter: hue-rotate(60deg) brightness(100%); /* yellow */ 
+    }
+
+    100% { filter: hue-rotate(200deg) brightness(100%); /* back to black */ 
+    } 
+}
+.second-page img{
+    background-color: rgb(156, 80, 80);
+    padding: 5%;
+}
+body.second-page p,
+body.second-page h1 {
+        animation: textColorCycle 10s linear infinite;
+    }
+    @keyframes textColorCycle {
+        0% {
+            color: black;
+        }
+        16% {
+            color: green;
+        }
+        33% {
+            color: blue;
+        }
+        50% {
+            color: red;
+        }
+        66% {
+            color: purple;
+        }
+        83% {
+            color: orange;
+        }
+        100% {
+            color: black;
+        }
+    }
+
+
